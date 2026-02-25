@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Root application component that composes all page sections in order: Header, Hero, About, Services, Gallery, Reviews, Contact, Footer, and FloatingCallButton.",
+  "frontend/src/components/Header.tsx": "Sticky navigation header with clinic logo/name, smooth-scroll nav links (now including a \"Gallery\" link between Services and Reviews), Call Now button, and responsive hamburger menu.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero with background image, gradient overlay, clinic name, tagline, 5-star rating badge, CTA buttons, and info pills — removed deprecated `transform` utility class.",
+  "frontend/src/components/AboutSection.tsx": "About Us section with a two-column layout featuring a branded info card with clinic description and a grid of four highlight cards (Compassionate Care, Quality Treatment, 24-Hour availability, Friendly Staff).",
+  "frontend/src/components/ServicesSection.tsx": "Dark teal services grid with six service cards and a Call Us CTA — removed deprecated `transform` utility class from the CTA button.",
+  "frontend/src/components/ReviewsSection.tsx": "Patient testimonials section with overall 5.0 rating card and three individual review cards — fixed `flex-shrink-0` → `shrink-0`.",
+  "frontend/src/components/ContactSection.tsx": "Contact and location section with address, phone, hours, areas served, and Google Maps embed — fixed all `flex-shrink-0` → `shrink-0` occurrences.",
+  "frontend/src/components/Footer.tsx": "Three-column footer with branding, quick links, contact details, copyright, and caffeine.ai attribution — fixed all `flex-shrink-0` → `shrink-0` occurrences.",
+  "frontend/src/components/FloatingCallButton.tsx": "Fixed bottom-right floating call button linking to tel:07633021168 — removed deprecated `transform` class and fixed `block hidden` conflict by using `hidden sm:inline`.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks; no backend queries needed for this static informational website.",
+  "frontend/src/index.css": "Global styles with OKLCH color system, Google Fonts import (Lora + Inter), custom shadow utilities (shadow-clinic, shadow-float), and smooth scroll behavior.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with custom teal, gold, and warm color palettes, Lora/Inter font families, clinic-specific shadow utilities, and standard shadcn/ui token mappings.",
+  "frontend/src/components/GallerySection.tsx": "New Photo Gallery section displaying all 5 clinic images (ward overhead, patient ward, reception, consultation room, signboard) in a responsive 1/2/3-column grid with hover zoom and caption overlay effects, consistent with the warm teal/gold theme."
+}

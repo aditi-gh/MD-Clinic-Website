@@ -1,0 +1,36 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add Photo Gallery Section with Uploaded Clinic Images",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "summary": "Create a Photo Gallery section displaying 5 clinic images in a responsive grid layout between Services and Reviews sections",
+      "acceptanceCriteria": [
+        "A 'Photo Gallery' or 'Our Clinic' section is visible on the page between the Services and Reviews sections.",
+        "All 5 unique clinic images (gallery-ward-overhead.jpg, gallery-patient-ward.jpg, gallery-reception.jpg, gallery-consultation-room.jpg, gallery-signboard.jpg) are displayed as static assets from frontend/public/assets/generated/.",
+        "Gallery uses a responsive grid: 3 columns on desktop (≥1024px), 2 columns on tablet (≥640px), 1 column on mobile.",
+        "Images have rounded corners, soft drop shadows, and a subtle zoom or overlay effect on hover.",
+        "A 'Gallery' nav link is added to the Header and scrolls to the section.",
+        "The section heading and styling are consistent with the existing warm teal/gold visual theme."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/GallerySection.tsx",
+          "operation": "create",
+          "description": "Create a new GallerySection component that renders a 'Photo Gallery' or 'Our Clinic' heading and displays all 5 clinic images (frontend/public/assets/generated/gallery-ward-overhead.dim_800x600.jpg, frontend/public/assets/generated/gallery-patient-ward.dim_800x1000.jpg, frontend/public/assets/generated/gallery-reception.dim_800x1000.jpg, frontend/public/assets/generated/gallery-consultation-room.dim_1200x675.jpg, frontend/public/assets/generated/gallery-signboard.dim_1200x900.jpg) in a responsive grid layout. Use Tailwind classes to implement 3 columns on desktop (lg:grid-cols-3), 2 columns on tablet (sm:grid-cols-2), and 1 column on mobile (grid-cols-1). Apply rounded corners, soft drop shadows, and a hover zoom or overlay effect consistent with the warm teal/gold theme. Include an id attribute 'gallery' for smooth scrolling."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Add a 'Gallery' navigation link to the Header component's navigation array that scrolls smoothly to the #gallery section. Place the link between the 'Services' and 'Reviews' nav items. Ensure the link styling matches existing nav links and is consistent with the warm teal/gold theme."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import the new GallerySection component and render it in the page layout between the ServicesSection and ReviewsSection components. Ensure the section is wired into the single-page scroll order so that the 'Gallery' nav link scrolls to it correctly."
+        }
+      ]
+    }
+  ]
+}

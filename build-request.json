@@ -1,0 +1,48 @@
+{
+  "kind": "build_request",
+  "title": "Add Photo Gallery Section with Uploaded Clinic Images",
+  "projectName": "Maa Durga Clinic",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Create a new 'Photo Gallery' section in the website that displays the 5 unique clinic photos provided by the user (ward/patient room overhead view, patient ward with IV drips, reception/entrance exterior, doctor's consultation room, and clinic signboard). The section should have a heading 'Our Clinic' or 'Photo Gallery', display images in a responsive masonry or grid layout (3 columns on desktop, 2 on tablet, 1 on mobile), with rounded corners, soft shadows, and hover zoom/overlay effects consistent with the site's warm teal/gold theme. Add a 'Gallery' nav link to the Header navigation and include the section in the page scroll order between the Services section and the Reviews section.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ],
+        "quotes": [
+          "these are the images. make a photo gallary section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A 'Photo Gallery' or 'Our Clinic' section is visible on the page between the Services and Reviews sections.",
+        "All 5 unique clinic images (gallery-ward-overhead.jpg, gallery-patient-ward.jpg, gallery-reception.jpg, gallery-consultation-room.jpg, gallery-signboard.jpg) are displayed as static assets from frontend/public/assets/generated/.",
+        "Gallery uses a responsive grid: 3 columns on desktop (≥1024px), 2 columns on tablet (≥640px), 1 column on mobile.",
+        "Images have rounded corners, soft drop shadows, and a subtle zoom or overlay effect on hover.",
+        "A 'Gallery' nav link is added to the Header and scrolls to the section.",
+        "The section heading and styling are consistent with the existing warm teal/gold visual theme."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/hooks/ or frontend/src/components/ui.",
+    "Images must be served as static assets from frontend/public/assets/generated/ — do not route them through the backend."
+  ],
+  "nonGoals": [
+    "No lightbox or full-screen modal viewer is required unless trivially implementable.",
+    "No backend storage or upload functionality for gallery images.",
+    "Do not alter any existing sections (Hero, About, Services, Reviews, Contact, Footer)."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": [
+      "Crop and optimize the overhead ward room photo for web display (image.png > gallery-ward-overhead.dim_800x600.jpg)",
+      "Crop and optimize the patient ward with IV drips photo for web display (image-1.png > gallery-patient-ward.dim_800x1000.jpg)",
+      "Crop and optimize the clinic reception/entrance exterior photo for web display (image-2.png > gallery-reception.dim_800x1000.jpg)",
+      "Crop and optimize the doctor's consultation room photo for web display (image-3.png > gallery-consultation-room.dim_1200x675.jpg)",
+      "Crop and optimize the clinic signboard photo for web display (image-4.png > gallery-signboard.dim_1200x900.jpg)"
+    ]
+  }
+}

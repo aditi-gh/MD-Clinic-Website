@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Professional clinic website for Maa Durga Clinic located in Ranchi, Jharkhand. Features 5.0 Google rating, 27 reviews, 24-hour availability, contact info (076330 21168), address (Montfort school, Konge Jaypur Road, near Government School, Ranchi, Jharkhand 834008), areas served (Konge), patient reviews from Aayu, Vikram Kumar Pathak, and Rijwan King, services section, Google Maps embed, and CTA sections.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Edit Images\n- Crop and optimize the overhead ward room photo for web display (image.png > gallery-ward-overhead.dim_800x600.jpg)\n- Crop and optimize the patient ward with IV drips photo for web display (image-1.png > gallery-patient-ward.dim_800x1000.jpg)\n- Crop and optimize the clinic reception/entrance exterior photo for web display (image-2.png > gallery-reception.dim_800x1000.jpg)\n- Crop and optimize the doctor's consultation room photo for web display (image-3.png > gallery-consultation-room.dim_1200x675.jpg)\n- Crop and optimize the clinic signboard photo for web display (image-4.png > gallery-signboard.dim_1200x900.jpg)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-hero-section-with-the-clinic-name-maa-durga-clinic-a-tagline-reflecting-affordable-quality-medical-treatment-a-prominent-call-now-button-linking-to-tel-07633021168-and-display-the-5-0-star-rating-badge-with-27-reviews",
+      "title": "Create a hero section with the clinic name 'Maa Durga Clinic', a tagline reflecting affordable, quality medical treatment, a prominent 'Call Now' button linking to tel:07633021168, and display the 5.0 star rating badge with '27 reviews'.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-us-section-describing-maa-durga-clinic-as-a-trusted-medical-clinic-in-jharkhand-offering-best-in-class-medical-treatment-and-medicines-at-minimum-cost-serving-the-konge-area-of-ranchi-24-hours-a-day",
+      "title": "Create an 'About Us' section describing Maa Durga Clinic as a trusted medical clinic in Jharkhand offering best-in-class medical treatment and medicines at minimum cost, serving the Konge area of Ranchi 24 hours a day.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-services-section-highlighting-key-offerings-such-as-general-medical-consultation-24-hour-emergency-care-pharmacy-medicines-and-affordable-treatment-packages",
+      "title": "Create a 'Services' section highlighting key offerings such as general medical consultation, 24-hour emergency care, pharmacy/medicines, and affordable treatment packages.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-patient-reviews-section-displaying-the-5-0-overall-rating-out-of-5-total-count-of-27-reviews-and-individual-review-cards-for-aayu-friendly-staff-top-notch-treatment-and-a-clean-facility-vikram-kumar-pathak-very-good-clinic-doctors-and-staffs-behaviour-excellent-and-rijwan-king-best-medical-services-each-card-should-show-reviewer-name-star-rating-5-stars-and-review-text",
+      "title": "Create a patient reviews section displaying the 5.0 overall rating out of 5, total count of 27 reviews, and individual review cards for Aayu ('Friendly staff, top-notch treatment, and a clean facility.'), Vikram Kumar Pathak ('Very good clinic & Doctors and staffs behaviour excellent'), and Rijwan King ('Best medical services.'). Each card should show reviewer name, star rating (5 stars), and review text.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-location-section-displaying-full-address-montfort-school-konge-jaypur-road-near-government-school-ranchi-konge-jharkhand-834008-phone-number-076330-21168-operating-hours-open-24-hours-all-days-and-areas-served-konge-include-a-clickable-call-us-button-and-an-embedded-google-maps-iframe-for-the-clinic-s-location",
+      "title": "Create a 'Contact & Location' section displaying: full address (Montfort school, Konge Jaypur Road, near Government School, Ranchi, Konge, Jharkhand 834008), phone number (076330 21168), operating hours (Open 24 Hours, all days), and areas served (Konge). Include a clickable 'Call Us' button and an embedded Google Maps iframe for the clinic's location.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-sticky-navigation-header-with-the-clinic-name-logo-on-the-left-and-nav-links-home-about-services-reviews-contact-on-the-right-include-a-mobile-hamburger-menu-for-smaller-screens",
+      "title": "Create a sticky navigation header with the clinic name/logo on the left and nav links (Home, About, Services, Reviews, Contact) on the right. Include a mobile hamburger menu for smaller screens.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-footer-with-the-clinic-name-tagline-quick-links-contact-details-and-a-copyright-notice-include-a-floating-call-now-button-fixed-at-the-bottom-right-corner-on-all-pages",
+      "title": "Create a footer with the clinic name, tagline, quick links, contact details, and a copyright notice. Include a floating 'Call Now' button fixed at the bottom-right corner on all pages.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-warm-trustworthy-visual-theme-appropriate-for-a-medical-clinic-use-a-primary-palette-of-deep-teal-green-and-warm-off-white-with-accents-of-gold-amber-use-clean-serif-or-semi-serif-headings-for-a-professional-yet-welcoming-feel-layouts-should-be-card-based-with-soft-shadows-and-rounded-corners-avoid-cold-blues-or-sterile-aesthetics",
+      "title": "Apply a warm, trustworthy visual theme appropriate for a medical clinic: use a primary palette of deep teal/green and warm off-white, with accents of gold/amber. Use clean serif or semi-serif headings for a professional yet welcoming feel. Layouts should be card-based with soft shadows and rounded corners. Avoid cold blues or sterile aesthetics.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-new-photo-gallery-section-in-the-website-that-displays-the-5-unique-clinic-photos-provided-by-the-user-ward-patient-room-overhead-view-patient-ward-with-iv-drips-reception-entrance-exterior-doctor-s-consultation-room-and-clinic-signboard-the-section-should-have-a-heading-our-clinic-or-photo-gallery-display-images-in-a-responsive-masonry-or-grid-layout-3-columns-on-desktop-2-on-tablet-1-on-mobile-with-rounded-corners-soft-shadows-and-hover-zoom-overlay-effects-consistent-with-the-site-s-warm-teal-gold-theme-add-a-gallery-nav-link-to-the-header-navigation-and-include-the-section-in-the-page-scroll-order-between-the-services-section-and-the-reviews-section",
+      "title": "Create a new 'Photo Gallery' section in the website that displays the 5 unique clinic photos provided by the user (ward/patient room overhead view, patient ward with IV drips, reception/entrance exterior, doctor's consultation room, and clinic signboard). The section should have a heading 'Our Clinic' or 'Photo Gallery', display images in a responsive masonry or grid layout (3 columns on desktop, 2 on tablet, 1 on mobile), with rounded corners, soft shadows, and hover zoom/overlay effects consistent with the site's warm teal/gold theme. Add a 'Gallery' nav link to the Header navigation and include the section in the page scroll order between the Services section and the Reviews section.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Add a photo gallery section showcasing clinic images provided by the user",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Maa Durga Clinic",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
